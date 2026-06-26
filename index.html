@@ -1,0 +1,259 @@
+<!DOCTYPE html> 
+<html lang="eng">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport"
+content="width=device-width,
+initial-scale=1.0" />
+    <title>La Bella Tavola</title>
+</head>
+<body>
+    <!-- HERO / HEADER -->
+     <header>
+        <div>
+            <div></div>
+            <h1>La Bella Tavola</h1>
+            <p>Authentic Italian Cuisine Since 1998</p>
+            
+              <span>*</span>
+              <span>*</span>
+              <span>*</span>
+              <span>*</span>
+              <span>*</span>
+            </div>
+        </div>
+        
+        
+        <nav>
+            <ul>
+                <div>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#book">Book A Table</a></li>
+                <li><a href="#hours">Hours</a></li>
+                <li><a href="#story">Video</a></li>
+                </div>
+            </ul>
+        </nav>
+     </header>
+
+     <main>
+
+        <!-- MENU SELECTION -->
+        <section id="menu">
+         <h2>Our Menu</h2>
+         <p>Fresh ingredients, timeless recipes</p>
+
+         <!-- STARTERS -->
+         <section>
+            <h3>Starters</h3>
+            <table border="1" cell spacing="0" cellpadding="10">
+                <thread>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thread>
+                <tbody>
+                    <tr>
+                        <td>Bruschetta</td>
+                        <td>Toasted bread with tomatoes & basil</td>
+                        <td>$8</td>
+                    </tr>
+                    <tr>
+                        <td>Soup of the Day</td>
+                        <td>Chef's selection, changes daily</td>
+                        <td>$7</td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+
+         <!-- MAINS -->
+         <section>
+            <h3>Mains</h3>
+            <table border="1" cell spacing="0" cellpadding="10">
+                <thread>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thread>
+                <tbody>
+                    <tr>
+                        <td>Burger</td>
+                        <td>Juicy beef party with lettuce & cheese</td>
+                        <td>$10</td>
+                    </tr>
+                    <tr>
+                        <td>Pizza Margherita</td>
+                        <td>Classic tomato, mozzarella & basil</td>
+                        <td>$15</td>
+                    </tr>
+                    <tr>
+                        <td>Pasta Carbonara</td>
+                        <td>Creamy egg sauce with pancetta</td>
+                        <td>$12</td>
+                    </tr>
+                    <tr>
+                        <td>Grilled Salmon</td>
+                        <td>Atlantic Salmon with lemon butter</td>
+                        <td>$18</td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+
+         <!-- DESSERTS -->
+         <section>
+            <h3>Desserts</h3>
+            <table border="1" cell spacing="0" cellpadding="10">
+                <thread>
+                    <tr>
+                        <th>Dish</th>
+                        <th>Description</th>
+                        <th>Price</th>
+                    </tr>
+                </thread>
+                <tbody>
+                    <tr>
+                        <td>Tiramisu</td>
+                        <td>Classic Italian Coffee Desert</td>
+                        <td>$9</td>
+                    </tr>
+                    <tr>
+                        <td>Chocolate Lava Cake</td>
+                        <td>Warm cake with molten center</td>
+                        <td>$10</td>
+                    </tr>
+                </tbody>
+            </table>
+         </section>
+        </section>
+
+        <!-- BOOK A TABLE -->
+         <section id="book">
+            <h2>Book a Table</h2>
+            <p>Reserve your spot for an unforgettable evening</p>
+
+            <form action="#" method="post">
+                <div>
+                    <label for="full-name">Full name<span>*</span></label><br />
+                    <input type="email" id="email" name="email" placeholder="jane@example.com"required />
+                </div>
+                <br />
+
+                <div>
+                    <label for="phone">Phone Number<span>*</span></label><br />
+                    <input type="number" id="guests" name="guests" value="2" min="1" required />
+                </div>
+                <br />
+
+                <div>
+                    <label for="date">Date <span>*</span></label><br />
+                    <input type="date" id="date" name="date" required />
+                </div>
+                <br />
+
+                <div>
+                    <label for="time">Preferred Time <span>*</span></label><br />
+                    <select id="time" name="time" required>
+                        <option value="">Select a time</option>
+                        <option>11:00 AM</option>
+                        <option>12:00 AM</option>
+                        <option>1:00 AM</option>
+                        <option>2:00 AM</option>
+                        <option>5:00 AM</option>
+                        <option>6:00 AM</option>
+                        <option>7:00 AM</option>
+                        <option>8:00 AM</option>
+                        <option>9:00 AM</option>
+                    </select>
+                </div>
+                <br />
+
+                <div>
+                    <label for="requests">Special Requests</label><br />
+                    <textarea id="requests" name="special_requests" rows="5" cols="40" placeholder="Allergies, dietary needs, celebrations, seating preferences..."></textarea>
+                </div>
+                <br />
+
+                <button type="submit">Confirm Reservation</button>
+                </form>
+                </section>
+
+                <!-- OPENING HOURS -->
+                <section id="hours">
+                    <h2>Opening Hours</h2>
+                    <p>We look forward to welcoming you</p>
+                    <article>
+                        <h3>Weekly Schedule</h3>
+                        <table border="1" cell spacing="0" cellpadding="10">
+                            <tbody>
+                                <tr>
+                                    <td>Monday - Thursday</td>
+                                    <td>11:00 AM - 10:00 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Friday - Saturday</td>
+                                    <td>11:00 AM - 11: 30 PM</td>
+                                </tr>
+                                <tr>
+                                    <td>Sunday</td>
+                                    <td>12:00 Pm - 9:00 PM</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </article>
+                </section>
+
+                <!-- STORY / VIDEO -->
+                <section id="story">
+                    <h2>Watch Our Story</h2>
+                    <p>A glimpse into our kitchen and atmosphere</p>
+
+                    <div>
+                        <iframe
+                          width="560"
+                          height="315"
+                          src=""
+                          title="La Bella Tavola Promo Video"
+                          frameborder="0"
+                          allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <p>replace the video URL above with your own promo video</p>
+                </section>
+
+                </main>
+
+                <!-- FOOTER -->
+                 <footer>
+                    <section>
+                        <div></div>
+                        <h2>La Bella Tavola</h2>
+                        <p>Authentic Italian cuisine made with love and the finest ingredients</p>
+                    </section>
+
+                    <section>
+                        <h3>Contact</h3>
+                        <p>+1 (555) 123-4567</p>
+                        <p>hello@labellatavola</p>
+                        <p>42 Olive Lane, New York, NY</p>
+                    </section>
+
+                    <section>
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#menu">Menu</a></li>
+                            <li><a href="#book">Reservations</a></li>
+                            <li><a href="#hours">Hours</a></li>
+                            <Li><a href="#story">Our Story</a></Li>
+                        </ul>
+                    </section>
+                 </footer>
+        
+</body>
+</html>
